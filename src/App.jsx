@@ -24,6 +24,7 @@ const App = () => {
       <section id="experience"><Experience /></section>
       <section id="projects"><Projects /></section>
       <section id="certifications"><Certification /></section>
+      <div className='p-14'></div>
       
       
       

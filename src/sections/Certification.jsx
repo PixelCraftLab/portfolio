@@ -128,7 +128,7 @@ import React from 'react'
 const Certification = () => {
     return (
         <div>
-            <motion.h2 className="text-heading mb-10"
+            <motion.h2 className="mt-20 text-heading mb-10"
                 initial={{ opacity: 0, x: -100 }}
                 whileInView={{ opacity: 1, x: 100 }}
                 transition={{ duration: 2.2, ease: "easeOut" }}
