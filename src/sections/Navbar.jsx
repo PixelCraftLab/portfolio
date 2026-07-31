@@ -8,8 +8,11 @@ function Navbar() {
   const items = [
     { label: "Home", href: "#home" },
     { label: "About", href: "#about" },
+     { label: "Experience", href: "#experience" },
+     { label: "Projects", href: "#projects" },
     { label: "Cretifications", href: "#certifications" },
-    { label: "Projects", href: "#projects" },
+    
+   
 
     { label: "Contact", href: "#about" },
   ];

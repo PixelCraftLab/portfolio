@@ -354,3 +354,57 @@ export const mySocials = [
   },
 ];
 
+
+
+export const experiences = [
+  {
+    id: 1,
+    company: "Own StartUp: MediConnect",
+    role: "Founder & Lead",
+    duration: "june 2025 - march 2026",
+    location: "Remoat",
+    description: [
+      "Founded and led the development of MediConnect, defining the product vision, technical roadmap, and execution strategy for a scalable healthcare platform.",
+      "Managed a cross-functional development team by planning sprints, assigning tasks, tracking progress, and ensuring timely delivery of project milestones.",
+      "Led daily team discussions, coordinated collaboration between developers and designers, resolved blockers, and fostered a culture of accountability and innovation.",
+      "Planned and executed the project roadmap by breaking complex objectives into achievable milestones while ensuring alignment with product goals.",
+      "Identified technical and operational risks early, analyzed potential challenges, and implemented mitigation strategies to maintain development momentum.",
+      "Collaborated with users and stakeholders to gather requirements, prioritize features, and translate business needs into scalable technical solutions.",
+      "Oversaw the complete software development lifecycle, including requirement analysis, architecture, development, testing, deployment, documentation, and iterative improvements.",
+      "Promoted continuous learning through knowledge sharing, progress reviews, mentoring, and helping the team overcome technical challenges.",
+      "Strengthened leadership, project management, strategic planning, communication, decision-making, and problem-solving skills by leading a real-world healthcare startup."
+    ],
+    // technologies: [
+    //   "React",
+    //   "JavaScript",
+    //   "Tailwind CSS",
+    //   "Git",
+    //   "GitHub"
+    // ]
+  },
+  {
+    id: 2,
+    company: "SmartaTech",
+    role: "AI/ML Intern",
+    duration: "June-1 2026 - July-31 2025",
+    location: "Bengaluru, Karnataka, India",
+    description: [
+      "Designed and developed an end-to-end Retrieval-Augmented Generation (RAG) solution tailored to real-world business requirements.",
+      "Built AI-powered applications using Python, LangChain, ChromaDB, Ollama, Large Language Models (LLMs), FastAPI, and Streamlit.",
+      "Developed intelligent document ingestion, indexing, semantic search, and context-aware retrieval pipelines for enterprise AI applications.",
+      "Integrated voice assistant capabilities into the RAG system to enable natural language interaction and conversational AI experiences.",
+      "Performed data collection, preprocessing, document parsing, embedding generation, and knowledge base management for AI/ML applications.",
+      "Engineered prompts and optimized LLM workflows to improve response quality, accuracy, and contextual relevance.",
+      "Developed scalable and maintainable software following best engineering practices while utilizing Git for version control and collaborative development.",
+      "Assisted in testing, debugging, performance optimization, and deployment of AI-powered web applications.",
+      "Collaborated with cross-functional teams to analyze business requirements and deliver practical AI-driven solutions."
+    ],
+    // technologies: [
+    //   "React",
+    //   "JavaScript",
+    //   "Tailwind CSS",
+    //   "Git",
+    //   "GitHub"
+    // ]
+  }
+];
