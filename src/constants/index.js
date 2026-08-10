@@ -362,6 +362,7 @@ export const experiences = [
     company: "Own StartUp: MediConnect",
     role: "Founder & Lead",
     duration: "june 2025 - march 2026",
+    herf: "",
     location: "Remoat",
     description: [
       "Founded and led the development of MediConnect, defining the product vision, technical roadmap, and execution strategy for a scalable healthcare platform.",
@@ -374,13 +375,13 @@ export const experiences = [
       "Promoted continuous learning through knowledge sharing, progress reviews, mentoring, and helping the team overcome technical challenges.",
       "Strengthened leadership, project management, strategic planning, communication, decision-making, and problem-solving skills by leading a real-world healthcare startup."
     ],
-    // technologies: [
-    //   "React",
-    //   "JavaScript",
-    //   "Tailwind CSS",
-    //   "Git",
-    //   "GitHub"
-    // ]
+    technologies: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Git",
+      "GitHub"
+    ]
   },
   {
     id: 2,
@@ -399,12 +400,12 @@ export const experiences = [
       "Assisted in testing, debugging, performance optimization, and deployment of AI-powered web applications.",
       "Collaborated with cross-functional teams to analyze business requirements and deliver practical AI-driven solutions."
     ],
-    // technologies: [
-    //   "React",
-    //   "JavaScript",
-    //   "Tailwind CSS",
-    //   "Git",
-    //   "GitHub"
-    // ]
+    technologies: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Git",
+      "GitHub"
+    ]
   }
 ];

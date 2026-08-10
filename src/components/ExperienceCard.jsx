@@ -1,17 +1,15 @@
 import { motion } from "framer-motion";
+import { useState } from "react";
 
 const ExperienceCard = ({ experience }) => {
+  const [expanded, setExpanded] = useState(false);
   return (
     <motion.div
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7 }}
       viewport={{ once: true }}
-      whileHover={{
-        scale: 1.02,
-        y: -5,
-      }}
-      className=" rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md p-8 shadow-xl transition-all duration-300"
+      className="relative z-10 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md p-8 shadow-xl transition-all duration-300"
     >
       <h3 className="text-3xl font-bold text-white">
         {experience.company}
@@ -28,17 +26,29 @@ const ExperienceCard = ({ experience }) => {
         <span>{experience.location}</span>
       </div>
 
-      <ul className="mt-6 space-y-3">
+      <div
+        className={`mt-6 space-y-3 ${expanded ? "" : "max-h-24 overflow-hidden"
+          }`}
+      >
         {experience.description.map((item, index) => (
-          <li
+          <div
             key={index}
             className="text-neutral-300 flex items-start gap-3"
           >
             <span className="text-blue-400 mt-1">●</span>
             <span>{item}</span>
-          </li>
+          </div>
         ))}
-      </ul>
+      </div>
+
+      {experience.description.length > 2 && (
+        <button
+          onClick={() => setExpanded(!expanded)}
+          className="mt-3 text-blue-400 hover:text-blue-300 text-sm font-medium"
+        >
+          {expanded ? "Read Less ↑" : "Read More ↓"}
+        </button>
+      )}
 
       <div className="flex flex-wrap gap-3 mt-8">
         {experience.technologies.map((tech, index) => (
