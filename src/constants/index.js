@@ -376,11 +376,14 @@ export const experiences = [
       "Strengthened leadership, project management, strategic planning, communication, decision-making, and problem-solving skills by leading a real-world healthcare startup."
     ],
     technologies: [
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
-      "Git",
-      "GitHub"
+      "Team Leadership",
+      "Teamwork",
+      "Team Management",
+      "Workforce Planning",
+      "Microsoft Azure",
+      "Risk Managment",
+      "Market analysis",
+      "Research Skills"
     ]
   },
   {
@@ -401,10 +404,17 @@ export const experiences = [
       "Collaborated with cross-functional teams to analyze business requirements and deliver practical AI-driven solutions."
     ],
     technologies: [
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
+      "Python",
+      "LLMs",
+      "FastAPI",
       "Git",
+      "Retrieval-Augmented Generation (RAG)",
+      "AI application development",
+      "Testing & debugging",
+      "Ollama",
+      "Embeddings",
+      "Prompt Engineering",
+      "Semantic Search",
       "GitHub"
     ]
   }
