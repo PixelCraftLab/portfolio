@@ -23,9 +23,9 @@ function FlipWords() {
   }, []);
 
   return (
-    <div id="flipwords">
+    <span id="flipwords" className="inline-block">
       {words[currentWordIndex]}
-    </div>
+    </span>
   );
 }
 

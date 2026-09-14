@@ -83,10 +83,9 @@ const imageXSpring = useSpring(imageX, { damping: 50 });
 
         <motion.img
           src="/assets/projects/VishalImg.png"
-          alt="My Image"
-          className="z-1 absolute bottom-5 left-190 right-0 w-72 object-contain lg:w-[500px] sm:w-52 md:w-72"
-          style={{x:imageXSpring}}
-
+          alt="Vishal Kumar Gowda"
+          className="z-1 absolute bottom-0 right-0 sm:right-2 md:right-6 lg:right-12 xl:right-16 w-44 sm:w-56 md:w-72 lg:w-[460px] xl:w-[520px] max-h-[70vh] object-contain pointer-events-none opacity-50 sm:opacity-75 md:opacity-100"
+          style={{ x: imageXSpring }}
         />
 
 

@@ -8,31 +8,27 @@ function Navbar() {
   const items = [
     { label: "Home", href: "#home" },
     { label: "About", href: "#about" },
-     { label: "Experience", href: "#experience" },
-     { label: "Projects", href: "#projects" },
-    { label: "Cretifications", href: "#certifications" },
-    
-   
-
+    { label: "Experience", href: "#experience" },
+    { label: "Projects", href: "#projects" },
+    { label: "Certifications", href: "#certifications" },
     { label: "Contact", href: "#about" },
   ];
 
   return (
-    <div className="fixed inset-x-0 z-20 backdrop-blur-lg">
-      <div className="mx-auto c-space  max-w-7xl">
-        <div className="flex items-center  justify-between py-2 sm:py-0">
-
-
+    <header className="fixed inset-x-0 top-0 z-30 bg-[#030412]/80 backdrop-blur-lg border-b border-white/5">
+      <div className="mx-auto c-space max-w-7xl">
+        <div className="flex items-center justify-between py-3 md:py-0">
           <a
-            className="text-[20px] font-bold text-neutral-400 hover:text-white"
-            href="/"
+            className="text-[20px] font-bold tracking-wider text-neutral-300 hover:text-white transition-colors"
+            href="#home"
           >
             VISHAL
           </a>
 
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="flex md:hidden cursor-pointer text-neutral-400"
+            className="flex md:hidden p-2 rounded-lg hover:bg-white/10 cursor-pointer text-neutral-400 focus:outline-none"
+            aria-label="Toggle Navigation"
           >
             <img
               src={isOpen ? "/assets/close.svg" : "/assets/menu.svg"}
@@ -41,7 +37,7 @@ function Navbar() {
             />
           </button>
 
-          <nav className="hidden sm:flex">
+          <nav className="hidden md:flex">
             <GooeyNav
               items={items}
               particleCount={19}
@@ -53,32 +49,32 @@ function Navbar() {
               colors={[1, 2, 3, 1, 2, 3, 1, 4]}
             />
           </nav>
-
         </div>
       </div>
+
       {isOpen && (
         <motion.div
-          className="block overflow-hidden text-center sm:hidden"
-          initial={{ opacity: 0, x: -10 }}
-          animate={{ opacity: 1, x: 0 }}
-          style={{ maxHeight: "100vh" }}
-          transition={{ duration: 1 }}
+          className="block md:hidden border-t border-white/10 bg-[#030412]/95 backdrop-blur-2xl px-6 py-4"
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -10 }}
+          transition={{ duration: 0.25 }}
         >
-          <nav className="pb-5">
-            <GooeyNav
-              items={items}
-              particleCount={15}
-              particleDistances={[70, 10]}
-              particleR={150}
-              initialActiveIndex={0}
-              animationTime={500}
-              timeVariance={500}
-              colors={[1, 2, 3, 4]}
-            />
+          <nav className="flex flex-col gap-2">
+            {items.map((item, index) => (
+              <a
+                key={index}
+                href={item.href}
+                onClick={() => setIsOpen(false)}
+                className="text-neutral-300 hover:text-white hover:bg-white/10 py-3 px-4 rounded-xl text-base font-medium transition-colors text-left"
+              >
+                {item.label}
+              </a>
+            ))}
           </nav>
         </motion.div>
       )}
-    </div>
+    </header>
   );
 }
 

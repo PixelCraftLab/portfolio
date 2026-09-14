@@ -127,25 +127,31 @@ import React from 'react'
 
 const Certification = () => {
     return (
-        <div>
-            <motion.h2 className="mt-20 text-heading mb-10"
-                initial={{ opacity: 0, x: -100 }}
-                whileInView={{ opacity: 1, x: 100 }}
-                transition={{ duration: 2.2, ease: "easeOut" }}
-                viewport={{ once: true, amount: 0.5 }}>
+        <div className="c-space my-10 md:my-16 w-full">
+            <motion.h2
+                className="text-heading mb-8 sm:mb-12"
+                initial={{ opacity: 0, x: -40 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ duration: 1.2, ease: "easeOut" }}
+                viewport={{ once: true, amount: 0.5 }}
+            >
                 Certifications
             </motion.h2>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 place-items-center">
-                <img className="h-60 object-contain" src="/assets/Certifications/AntropicAgent.png" alt="Anthropic Agent" />
-                <img className="h-60 object-contain" src="/assets/Certifications/ClaudeCodeInAction.png" alt="Claude Code in Action" />
-                <img className="h-60 object-contain" src="/assets/Certifications/AntropicAPI.png" alt="Anthropic API" />
-                <img className="h-60 object-contain" src="/assets/Certifications/MCPAntropic.png" alt="MCP Anthropic" />
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 place-items-center">
+                <div className="w-full flex justify-center p-3 bg-white/5 rounded-2xl border border-white/10 hover:border-blue-400/40 transition-colors">
+                    <img className="h-52 sm:h-60 w-auto max-w-full object-contain hover:scale-105 transition-transform duration-300" src="/assets/Certifications/AntropicAgent.png" alt="Anthropic Agent" />
+                </div>
+                <div className="w-full flex justify-center p-3 bg-white/5 rounded-2xl border border-white/10 hover:border-blue-400/40 transition-colors">
+                    <img className="h-52 sm:h-60 w-auto max-w-full object-contain hover:scale-105 transition-transform duration-300" src="/assets/Certifications/ClaudeCodeInAction.png" alt="Claude Code in Action" />
+                </div>
+                <div className="w-full flex justify-center p-3 bg-white/5 rounded-2xl border border-white/10 hover:border-blue-400/40 transition-colors">
+                    <img className="h-52 sm:h-60 w-auto max-w-full object-contain hover:scale-105 transition-transform duration-300" src="/assets/Certifications/AntropicAPI.png" alt="Anthropic API" />
+                </div>
+                <div className="w-full flex justify-center p-3 bg-white/5 rounded-2xl border border-white/10 hover:border-blue-400/40 transition-colors">
+                    <img className="h-52 sm:h-60 w-auto max-w-full object-contain hover:scale-105 transition-transform duration-300" src="/assets/Certifications/MCPAntropic.png" alt="MCP Anthropic" />
+                </div>
             </div>
-
-
-
-
         </div>
     )
 }

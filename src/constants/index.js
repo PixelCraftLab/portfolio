@@ -138,7 +138,7 @@ export const myProjects = [
         name: "Full stack soon",
       },
       {
-        id: 4,
+        id: 5,
         name: "Work in progress",
       }
     ],
@@ -296,7 +296,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 5,
+    id: 8,
     title: "MediConnect",
     description:
       "A healthcare-focused application built for Microsoft Imagine Cup that advanced to the SharkPool investment round, showcasing real-world impact and strong business potential.",

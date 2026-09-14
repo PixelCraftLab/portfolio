@@ -27,25 +27,19 @@ export function Frameworks() {
 
 
   return (
-    <div className="relative flex h-[15rem] w-full flex-col items-center justify-center">
-      <OrbitingCircles iconSize={30} radius={160} >
-        {skills1.map((skill, index) => (<Icon key={index} src={`assets/logos/${skill}.svg`} />))}
-        {/* <Icons.whatsapp />
-        <Icons.notion />
-        <Icons.openai />
-        <Icons.googleDrive />
-        <Icons.whatsapp /> */}
+    <div className="relative flex h-full min-h-[14rem] sm:min-h-[16rem] w-full flex-col items-center justify-center scale-75 sm:scale-90 md:scale-95 lg:scale-110 transition-transform">
+      <OrbitingCircles iconSize={28} radius={140}>
+        {skills1.map((skill, index) => (
+          <Icon key={index} src={`assets/logos/${skill}.svg`} />
+        ))}
       </OrbitingCircles>
-      <OrbitingCircles iconSize={65} radius={100} reverse speed={2}>
-        {skills2.reverse().map((skill, index) => (<Icon key={index} src={`assets/logos/${skill}.svg`} />))}
-        {/* <Icons.whatsapp />
-        <Icons.notion />
-        <Icons.openai />
-        <Icons.googleDrive /> */}
+      <OrbitingCircles iconSize={50} radius={85} reverse speed={2}>
+        {skills2.map((skill, index) => (
+          <Icon key={index} src={`assets/logos/${skill}.svg`} />
+        ))}
       </OrbitingCircles>
-
     </div>
-  )
+  );
 }
 
 // const Icons = {
