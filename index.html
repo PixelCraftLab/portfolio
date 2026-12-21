@@ -2,13 +2,564 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/LoGo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
+    <title>Vishal Kumar Gowda | Quantitative research and developer tooling</title>
+    <meta
+      name="description"
+      content="Vishal Kumar Gowda, WorldQuant BRAIN Research Consultant. Alpha research, Python and JavaScript developer tooling, and products built end to end."
+    />
+    <meta name="theme-color" content="#05070f" />
+    <meta property="og:title" content="Vishal Kumar Gowda" />
+    <meta
+      property="og:description"
+      content="WorldQuant BRAIN Research Consultant. Alpha research, developer tooling, and products built end to end."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-    <!-- <script src="flip.js"></script> -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#home">VISHAL</a>
+        <nav class="nav" id="nav" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#recognition">Recognition</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Research Consultant, WorldQuant BRAIN</p>
+            <h1>Vishal Kumar Gowda</h1>
+            <p class="lede">
+              I build and test alphas, write the software that makes the research faster,
+              and ship products end to end. Student in Pune, India.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View my work</a>
+              <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            </div>
+            <ul class="hero-stats">
+              <li>
+                <strong>Gold</strong>
+                <span>WorldQuant Challenge</span>
+              </li>
+              <li>
+                <strong>Nov 2026</strong>
+                <span>BRAIN Consultant since</span>
+              </li>
+              <li>
+                <strong>4</strong>
+                <span>Anthropic certificates</span>
+              </li>
+              <li>
+                <strong>2</strong>
+                <span>YouTube channels</span>
+              </li>
+            </ul>
+          </div>
+          <figure class="hero-portrait reveal">
+            <img src="/assets/img/vishal.webp" alt="Vishal Kumar Gowda" width="900" height="900" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="wrap">
+          <p class="eyebrow reveal">About</p>
+          <h2 class="section-title reveal">Taking things apart, then building with them</h2>
+          <div class="about-grid">
+            <div class="about-prose reveal">
+              <p>
+                I'm a student in Pune who takes complicated things apart until I understand
+                how they work, then builds something with them.
+              </p>
+              <p>
+                Quantitative research is where most of that goes. As a WorldQuant BRAIN
+                Research Consultant I build alphas, the small mathematical expressions that
+                try to predict how a market will move, and test them against historical
+                data. Most of my ideas die in simulation. The ones that survive have to hold
+                up on Sharpe, fitness, turnover, robustness and correlation to what is
+                already out there, not just one good backtest.
+              </p>
+              <p>
+                I write the software around the work too. Python and JavaScript, mostly
+                tools that fix something that annoyed me, and some of those end up as
+                packages on npm. My strongest work is in Python: retrieval systems and
+                developer tooling.
+              </p>
+              <p>
+                I'm building aanitor, a caffeine-free recovery drink, which means the
+                formula, the design and the packaging, not just the idea. Before that came
+                MediConnect, a healthcare app built for the Microsoft Imagine Cup that
+                reached the Sharkpool investment round.
+              </p>
+              <p>
+                Alongside all of it I run two YouTube channels and an Instagram page end to
+                end, writing, producing and publishing every video myself. I'm working
+                toward Google Summer of Code 2027 with contributions to open-source Python
+                projects.
+              </p>
+            </div>
+            <aside class="fact-card reveal">
+              <dl>
+                <div>
+                  <dt>Based in</dt>
+                  <dd>Pune, India</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Quantitative research, developer tooling, product</dd>
+                </div>
+                <div>
+                  <dt>Currently</dt>
+                  <dd>BRAIN Research Consultant, GSoC 2027 preparation</dd>
+                </div>
+                <div>
+                  <dt>Languages</dt>
+                  <dd>Python, JavaScript, HTML, CSS</dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:vishalgowdask65@gmail.com">vishalgowdask65@gmail.com</a></dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOCUS -->
+      <section class="section" id="focus">
+        <div class="wrap">
+          <p class="eyebrow reveal">What I work on</p>
+          <h2 class="section-title reveal">Three things, one habit</h2>
+          <div class="card-grid">
+            <article class="focus-card reveal">
+              <h3>Alpha research</h3>
+              <p>
+                Building and testing alphas on WorldQuant BRAIN, mostly in the ASI universe.
+                Every candidate is judged on Sharpe, fitness, turnover, robustness and
+                correlation to alphas already in production, not on a single backtest.
+              </p>
+            </article>
+            <article class="focus-card reveal">
+              <h3>Developer tooling</h3>
+              <p>
+                Python and JavaScript tools that fix something that annoyed me. Some become
+                packages: byte-craft is published on npm. The rest run my own research and
+                content workflows.
+              </p>
+            </article>
+            <article class="focus-card reveal">
+              <h3>Product and startup</h3>
+              <p>
+                aanitor, a caffeine-free recovery drink, from formula to packaging. Earlier,
+                MediConnect, a healthcare app built for the Microsoft Imagine Cup that
+                reached the Sharkpool investment round.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section" id="experience">
+        <div class="wrap">
+          <p class="eyebrow reveal">Experience</p>
+          <h2 class="section-title reveal">Where I've worked</h2>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-head">
+                <div>
+                  <h3>WorldQuant BRAIN</h3>
+                  <p class="role">Research Consultant</p>
+                </div>
+                <p class="when">Nov 2026 to present</p>
+              </div>
+              <p class="timeline-lede">
+                BRAIN is a research platform where you build alphas, small mathematical
+                expressions that try to predict how a market will move, then test them
+                against historical data across regions.
+              </p>
+              <ul class="bullets">
+                <li>Build and test alphas across BRAIN's regions, mostly in the ASI universe.</li>
+                <li>
+                  Judge every candidate on Sharpe, fitness, turnover, robustness and
+                  correlation to alphas already in production, not on one good backtest.
+                </li>
+                <li>
+                  Maintain the portfolio view: which alphas to keep, which to watch, and
+                  which to drop as correlation and decay move.
+                </li>
+                <li>Build my own research tooling in Python to run, record and review simulations faster.</li>
+                <li>Reached Gold level in the WorldQuant Challenge, after Silver and Bronze.</li>
+              </ul>
+              <ul class="tags">
+                <li>Alpha research</li>
+                <li>ASI universe</li>
+                <li>Sharpe, fitness, turnover</li>
+                <li>Python tooling</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-head">
+                <div>
+                  <h3>SmartaTech</h3>
+                  <p class="role">AI/ML Intern</p>
+                </div>
+                <p class="when">Jun 2026 to Jul 2026<span>Bengaluru, India</span></p>
+              </div>
+              <p class="timeline-lede">
+                My first internship was at SmartaTech in Bengaluru, building a
+                retrieval-augmented generation application.
+              </p>
+              <ul class="bullets">
+                <li>
+                  Designed and developed an end-to-end retrieval-augmented generation
+                  application tailored to real business requirements.
+                </li>
+                <li>
+                  Built the document ingestion, chunking, embedding and semantic retrieval
+                  pipelines in Python with LangChain and a vector store.
+                </li>
+                <li>Added voice interaction so users could ask questions about their documents in natural language.</li>
+                <li>Worked with the team on testing, debugging and deploying the AI web app.</li>
+              </ul>
+              <ul class="tags">
+                <li>Python</li>
+                <li>RAG</li>
+                <li>LangChain</li>
+                <li>FastAPI</li>
+                <li>LLMs</li>
+              </ul>
+            </article>
+          </div>
+
+          <h3 class="sub-title reveal">Ventures</h3>
+          <div class="card-grid two">
+            <article class="focus-card reveal">
+              <h3>aanitor</h3>
+              <p class="mini-meta">Caffeine-free recovery drink, building</p>
+              <p>
+                A recovery drink without caffeine. I work on the formula, the design and the
+                packaging, not just the product idea.
+              </p>
+            </article>
+            <article class="focus-card reveal">
+              <h3>MediConnect</h3>
+              <p class="mini-meta">Microsoft Imagine Cup, Sharkpool investment round</p>
+              <p>
+                A healthcare app built for the Microsoft Imagine Cup that advanced to the
+                Sharkpool investment round. Technical and product lead in a two-person team
+                over three months: architecture, core development and workflow design.
+              </p>
+              <a class="inline-link" href="https://my-imagine-cup.vercel.app/" target="_blank" rel="noreferrer">See the build</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="wrap">
+          <p class="eyebrow reveal">Projects</p>
+          <h2 class="section-title reveal">Things I've shipped</h2>
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <a class="project-media" href="https://github.com/PixelCraftLab/custom-RAG" target="_blank" rel="noreferrer">
+                <img src="/assets/img/custom-rag.webp" alt="Custom RAG document assistant interface" loading="lazy" />
+              </a>
+              <div class="project-body">
+                <h3>Custom RAG</h3>
+                <p>
+                  Production document assistant built during my internship. Upload PDFs, ask
+                  questions, get answers grounded in the document rather than the model's
+                  memory.
+                </p>
+                <ul class="tags">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>LangChain</li>
+                  <li>Vector search</li>
+                  <li>React</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/PixelCraftLab/custom-RAG" target="_blank" rel="noreferrer">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <a class="project-media" href="https://house-price-prediction-8lvyc5hyb2dorgh3kymcx2.streamlit.app/" target="_blank" rel="noreferrer">
+                <img src="/assets/img/house-price.webp" alt="House price prediction app" loading="lazy" />
+              </a>
+              <div class="project-body">
+                <h3>House Price Prediction</h3>
+                <p>
+                  End-to-end machine learning app: cleaning, feature engineering, model
+                  training and evaluation, wrapped in a Streamlit interface for instant
+                  estimates.
+                </p>
+                <ul class="tags">
+                  <li>Python</li>
+                  <li>scikit-learn</li>
+                  <li>Pandas</li>
+                  <li>Streamlit</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://house-price-prediction-8lvyc5hyb2dorgh3kymcx2.streamlit.app/" target="_blank" rel="noreferrer">Live app</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <a class="project-media" href="https://shop-store-tidw.vercel.app/" target="_blank" rel="noreferrer">
+                <img src="/assets/img/smart-store.webp" alt="Smart Store storefront" loading="lazy" />
+              </a>
+              <div class="project-body">
+                <h3>Smart Store</h3>
+                <p>
+                  An online store with a component-driven front end, built to work out how
+                  far I could take a shop interface without a framework doing the thinking
+                  for me.
+                </p>
+                <ul class="tags">
+                  <li>React</li>
+                  <li>Tailwind CSS</li>
+                  <li>Vercel</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://shop-store-tidw.vercel.app/" target="_blank" rel="noreferrer">Live site</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <a class="project-media" href="https://weather-sync-kappa.vercel.app/" target="_blank" rel="noreferrer">
+                <img src="/assets/img/weather-sync.webp" alt="Weather Sync app" loading="lazy" />
+              </a>
+              <div class="project-body">
+                <h3>WeatherSync</h3>
+                <p>
+                  Live weather by location, built around async data fetching and state that
+                  stays honest when a request fails or a city has no match.
+                </p>
+                <ul class="tags">
+                  <li>JavaScript</li>
+                  <li>REST APIs</li>
+                  <li>Async/await</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://weather-sync-kappa.vercel.app/" target="_blank" rel="noreferrer">Live site</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <a class="project-media" href="https://login-auth-two-alpha.vercel.app/" target="_blank" rel="noreferrer">
+                <img src="/assets/img/login-auth.webp" alt="Login authentication app" loading="lazy" />
+              </a>
+              <div class="project-body">
+                <h3>LoginAuth</h3>
+                <p>
+                  Client-side authentication flow: registration, validation, protected
+                  routes and session persistence. Small on purpose, so every failure case
+                  was easy to see.
+                </p>
+                <ul class="tags">
+                  <li>JavaScript</li>
+                  <li>Session handling</li>
+                  <li>Form validation</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://login-auth-two-alpha.vercel.app/" target="_blank" rel="noreferrer">Live site</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <a class="project-media" href="https://tic-tac-toe-xox-5epd.vercel.app/" target="_blank" rel="noreferrer">
+                <img src="/assets/img/tic-tac-toe.webp" alt="Tic Tac Toe game" loading="lazy" />
+              </a>
+              <div class="project-body">
+                <h3>Tic Tac Toe</h3>
+                <p>
+                  The first thing I built to learn state. Turn handling, win detection and
+                  draw conditions, with a reset that actually resets.
+                </p>
+                <ul class="tags">
+                  <li>JavaScript</li>
+                  <li>Game logic</li>
+                  <li>CSS</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://tic-tac-toe-xox-5epd.vercel.app/" target="_blank" rel="noreferrer">Live site</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECOGNITION -->
+      <section class="section" id="recognition">
+        <div class="wrap">
+          <p class="eyebrow reveal">Recognition</p>
+          <h2 class="section-title reveal">Awards and certifications</h2>
+
+          <h3 class="sub-title reveal">WorldQuant Challenge</h3>
+          <p class="section-lede reveal">
+            Certificate of Accomplishment, in recognition for reaching each level in the
+            WorldQuant Challenge, authorised and presented by Nitish Maini, Chief Strategy
+            Officer of WorldQuant.
+          </p>
+          <div class="award-grid">
+            <figure class="award reveal">
+              <a href="/assets/img/wq-gold.webp" target="_blank" rel="noreferrer">
+                <img src="/assets/img/wq-gold.webp" alt="WorldQuant BRAIN Certificate of Accomplishment, Gold level" loading="lazy" />
+              </a>
+              <figcaption>
+                <strong class="gold">Gold level</strong>
+                <span>Certificate of Accomplishment, WorldQuant Challenge</span>
+              </figcaption>
+            </figure>
+            <figure class="award reveal">
+              <a href="/assets/img/wq-silver.webp" target="_blank" rel="noreferrer">
+                <img src="/assets/img/wq-silver.webp" alt="WorldQuant BRAIN Certificate of Accomplishment, Silver level" loading="lazy" />
+              </a>
+              <figcaption>
+                <strong class="silver">Silver level</strong>
+                <span>Certificate of Accomplishment, WorldQuant Challenge</span>
+              </figcaption>
+            </figure>
+            <figure class="award reveal">
+              <a href="/assets/img/wq-bronze.webp" target="_blank" rel="noreferrer">
+                <img src="/assets/img/wq-bronze.webp" alt="WorldQuant BRAIN Certificate of Accomplishment, Bronze level" loading="lazy" />
+              </a>
+              <figcaption>
+                <strong class="bronze">Bronze level</strong>
+                <span>Certificate of Accomplishment, WorldQuant Challenge</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="consultant-note reveal">
+            <img src="/assets/img/brain-kit.webp" alt="WorldQuant BRAIN welcome kit: bag, notebook, pen and umbrella" loading="lazy" />
+            <div>
+              <h3>BRAIN Research Consultant</h3>
+              <p>
+                Approved as a WorldQuant BRAIN Research Consultant in November 2026, and the
+                welcome kit followed in December. The work since has been alphas: build,
+                test, throw most of them away, keep the ones that survive.
+              </p>
+            </div>
+          </div>
+
+          <h3 class="sub-title reveal">Certifications</h3>
+          <div class="cert-grid">
+            <figure class="cert reveal">
+              <a href="/assets/img/cert-anthropic-api.webp" target="_blank" rel="noreferrer"><img src="/assets/img/cert-anthropic-api.webp" alt="Certificate: Claude with the Anthropic API" loading="lazy" /></a>
+              <figcaption>Claude with the Anthropic API<span>Anthropic, March 2026</span><a class="cert-verify" href="https://verify.skilljar.com/c/ungom7mrf265" target="_blank" rel="noreferrer">Verify</a></figcaption>
+            </figure>
+            <figure class="cert reveal">
+              <a href="/assets/img/cert-claude-code.webp" target="_blank" rel="noreferrer"><img src="/assets/img/cert-claude-code.webp" alt="Certificate: Claude Code in Action" loading="lazy" /></a>
+              <figcaption>Claude Code in Action<span>Anthropic, March 2026</span><a class="cert-verify" href="https://verify.skilljar.com/c/j8utb8x95rcv" target="_blank" rel="noreferrer">Verify</a></figcaption>
+            </figure>
+            <figure class="cert reveal">
+              <a href="/assets/img/cert-mcp.webp" target="_blank" rel="noreferrer"><img src="/assets/img/cert-mcp.webp" alt="Certificate: Introduction to Model Context Protocol" loading="lazy" /></a>
+              <figcaption>Introduction to Model Context Protocol<span>Anthropic, March 2026</span><a class="cert-verify" href="https://verify.skilljar.com/c/4uazrnmvtkj5" target="_blank" rel="noreferrer">Verify</a></figcaption>
+            </figure>
+            <figure class="cert reveal">
+              <a href="/assets/img/cert-agent-skills.webp" target="_blank" rel="noreferrer"><img src="/assets/img/cert-agent-skills.webp" alt="Certificate: Introduction to agent skills" loading="lazy" /></a>
+              <figcaption>Introduction to agent skills<span>Anthropic</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHANNELS -->
+      <section class="section" id="channels">
+        <div class="wrap">
+          <p class="eyebrow reveal">Content</p>
+          <h2 class="section-title reveal">Channels I run</h2>
+          <p class="section-lede reveal">
+            Writing, producing and publishing every video myself, from script to upload.
+          </p>
+          <div class="card-grid">
+            <article class="focus-card reveal">
+              <h3>Moment Decode</h3>
+              <p class="mini-meta">YouTube, psychology explainers</p>
+              <p>Short videos that take one psychology idea and make it usable.</p>
+              <a class="inline-link" href="https://www.youtube.com/@MomentDecodeShorts" target="_blank" rel="noreferrer">Watch on YouTube</a>
+            </article>
+            <article class="focus-card reveal">
+              <h3>Pebble &amp; Pip</h3>
+              <p class="mini-meta">YouTube, animated songs for kids</p>
+              <p>Songs for preschoolers, built around words they are learning that week.</p>
+              <a class="inline-link" href="https://www.youtube.com/@PebbleAndPipSongs" target="_blank" rel="noreferrer">Watch on YouTube</a>
+            </article>
+            <article class="focus-card reveal">
+              <h3>Instagram</h3>
+              <p class="mini-meta">@momentdecode</p>
+              <p>The same ideas from Moment Decode, cut short for a feed.</p>
+              <a class="inline-link" href="https://www.instagram.com/momentdecode/" target="_blank" rel="noreferrer">See the page</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact">
+        <div class="wrap">
+          <p class="eyebrow reveal">Contact</p>
+          <h2 class="section-title reveal">If you're working on quant research or developer tooling, I'd like to hear about it</h2>
+          <div class="contact-actions reveal">
+            <button class="btn btn-primary" id="copyEmail" data-email="vishalgowdask65@gmail.com">
+              Copy email address
+            </button>
+            <a class="btn btn-ghost" href="mailto:vishalgowdask65@gmail.com">vishalgowdask65@gmail.com</a>
+          </div>
+          <ul class="social-list reveal">
+            <li><a href="https://github.com/PixelCraftLab" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/vishal-kumar-gowda-686729379/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://leetcode.com/u/VishalKumarGowda/" target="_blank" rel="noreferrer">LeetCode</a></li>
+            <li><a href="https://www.instagram.com/vishal_k_gowda_sk/" target="_blank" rel="noreferrer">Instagram</a></li>
+            <li><a href="https://wa.me/918088833875" target="_blank" rel="noreferrer">WhatsApp</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Vishal Kumar Gowda, Pune, India</p>
+        <p><a href="#home">Back to top</a></p>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
   </body>
 </html>
