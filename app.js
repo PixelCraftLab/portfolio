@@ -86,3 +86,62 @@
     });
   }
 })();
+
+/* ---------- hero parallax with damped spring (ported from the previous site) ----------
+   Original: motion/react useSpring(scrollYProgress, { damping: 60 }) with
+   useTransform ranges [0, 0.5] -> mountain-3 70%, planets -20%, mountain-2 30%, mountain-1 0%.
+   Same stiffness/mass defaults (100 / 1) and the same damping value. */
+(function () {
+  var layers = [
+    { sel: ".bg-m3", to: 70 },
+    { sel: ".bg-planets", to: -20 },
+    { sel: ".bg-m2", to: 30 },
+    { sel: ".bg-m1", to: 0 }
+  ].map(function (l) {
+    return { el: document.querySelector(l.sel), to: l.to };
+  }).filter(function (l) { return !!l.el; });
+
+  if (!layers.length) return;
+
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) return;
+
+  var STIFFNESS = 100;
+  var DAMPING = 60;
+  var MASS = 1;
+
+  var value = 0;
+  var velocity = 0;
+  var last = 0;
+
+  function progress() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if (max <= 0) return 0;
+    var p = window.scrollY / max;
+    return p < 0 ? 0 : p > 1 ? 1 : p;
+  }
+
+  function map(p, to) {
+    var t = p >= 0.5 ? to : (p / 0.5) * to;
+    return to >= 0 ? Math.min(to, Math.max(0, t)) : Math.max(to, Math.min(0, t));
+  }
+
+  function frame(now) {
+    if (!last) last = now;
+    var dt = Math.min(0.064, (now - last) / 1000);
+    last = now;
+
+    var target = progress();
+    var accel = (STIFFNESS * (target - value) - DAMPING * velocity) / MASS;
+    velocity += accel * dt;
+    value += velocity * dt;
+
+    for (var i = 0; i < layers.length; i++) {
+      var y = map(value, layers[i].to);
+      layers[i].el.style.transform = "translate3d(0," + y.toFixed(3) + "%,0)";
+    }
+    requestAnimationFrame(frame);
+  }
+
+  requestAnimationFrame(frame);
+})();
