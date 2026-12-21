@@ -186,6 +186,45 @@ ul {
   overflow: hidden;
 }
 
+/* ---------- hero scene (restored from the previous site) ---------- */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: #030412;
+  pointer-events: none;
+}
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
+  will-change: transform;
+}
+
+.bg-sky {
+  background-image: url("/assets/img/sky.webp");
+  animation: skyPulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.bg-m3 { background-image: url("/assets/img/mountain-3.webp"); }
+.bg-planets { background-image: url("/assets/img/planets.webp"); }
+.bg-m2 { background-image: url("/assets/img/mountain-2.webp"); }
+.bg-m1 { background-image: url("/assets/img/mountain-1.webp"); }
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+@keyframes skyPulse {
+  50% { opacity: 0.5; }
+}
+
 .hero-glow {
   position: absolute;
   inset: -30% -10% auto -10%;
@@ -198,6 +237,7 @@ ul {
 
 .hero-inner {
   position: relative;
+  z-index: 2;
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
   gap: 48px;
@@ -216,7 +256,7 @@ ul {
 .hero h1 {
   font-size: clamp(2.3rem, 6vw, 4.1rem);
   font-weight: 800;
-  background: linear-gradient(100deg, #ffffff 20%, #c7d2fe 62%, #5eead4 100%);
+  background: linear-gradient(100deg, #ffffff 0%, #bfdbfe 55%, #3b82f6 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -963,3 +1003,16 @@ ul {
   border-bottom: 1px solid currentColor;
 }
 .cert-verify:hover { opacity: 0.75; }
+
+/* hero copy over the scene: keep the text light, as the previous site did */
+.hero .lede { color: #e6edf9; }
+.hero .hero-stats span { color: #c3cee0; }
+.hero .hero-stats li { border-color: rgba(255, 255, 255, 0.14); }
+
+/* keep the mountain band readable on narrow screens instead of stretching it */
+@media (max-width: 760px) {
+  .bg-layer:not(.bg-sky) {
+    background-size: auto 58%;
+    background-position: bottom center;
+  }
+}
